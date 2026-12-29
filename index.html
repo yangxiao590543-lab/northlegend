@@ -24,7 +24,7 @@
   nav a:hover { color: #111; text-decoration: underline; }
   .hero { position: relative; overflow: hidden; isolation: isolate; border-bottom: 1px solid var(--line); background: linear-gradient(135deg, #0f172a 0%, #312e81 48%, #9a3412 100%); }
   .hero::after { content: ""; position: absolute; z-index: -1; inset: 0; opacity: .42; background: linear-gradient(25deg, transparent 60%, #fbbf2421 60.15%, transparent 60.4%), radial-gradient(ellipse at 78% 70%, #fb923c3d, transparent 50%); }
-  .hero .wrap { display: grid; grid-template-columns: 1fr minmax(0, .68fr); align-items: center; gap: clamp(1.5rem, 5vw, 4rem); padding-block: clamp(2.5rem, 7vw, 5rem); }
+  .hero .wrap { display: grid; grid-template-columns: 1fr; align-items: center; gap: clamp(1.5rem, 5vw, 4rem); padding-block: clamp(2.5rem, 7vw, 5rem); }
   .download-panel { max-width: 40rem; margin-inline: auto; text-align: center; }
   .poster { width: 100%; max-width: 480px; height: auto; justify-self: center; }
   h1, h2 { font-family: "Noto Serif SC", "Songti SC", SimSun, serif; line-height: 1.15; text-shadow: 0 1px 0 #ffe49a, 0 0 6px #f28a27, 0 0 12px #b84216; }
@@ -64,7 +64,7 @@
 <div class="announcement-preview"><img src="图片_20261227192733_192_4.jpg" alt="微信群、抖音群和群主微信二维码，请大家加入最新群组并收藏本站网址"></div>
 <header><div class="wrap">
   <a class="brand" href="#home">北美归来传奇</a>
-  <nav aria-label="主导航"><a href="#recharge">美元充值</a><a href="#support">客服与退款</a></nav>
+  <nav aria-label="主导航"><a href="#shabak-gallery">攻城图集</a><a href="#recharge">美元充值</a><a href="#support">客服与退款</a></nav>
 </div></header>
 <main id="home">
   <div class="hero"><div class="wrap">
@@ -75,9 +75,23 @@
       <div class="hero-actions"><a class="button" href="https://github.com/yangxiao590543-lab/northlegend/releases/download/northlegend/V1.1.rar">海外玩家下载</a></div>
       <div class="hero-actions"><a class="button" href="https://wwboy.lanzouv.com/iyEap4j7ruxg">中国国内玩家下载</a></div>
     </div>
-    <img class="poster" src="22_45_32.png" width="1024" height="1024" alt="沙巴克攻城公告">
   </div></div>
   <div class="wrap">
+    <section id="shabak-gallery">
+      <h2>沙巴克攻城 · 精彩瞬间</h2>
+      <p>2026年12月28日，本服首次沙巴克攻城圆满落幕。胜方：战神殿；败方最强：铁血兄弟汇。奖金共计人民币10,000元，已当场发放。</p>
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1rem; margin-block: 1.2rem;">
+        <img src="shabak-1228-1.jpg" alt="沙巴克攻城战斗截图：皇宫台阶冰咆哮" style="display: block; width: 100%; height: auto;">
+        <img src="shabak-1228-2.jpg" alt="沙巴克攻城战斗截图：白日门大战神兽" style="display: block; width: 100%; height: auto;">
+        <img src="shabak-1228-3.jpg" alt="沙巴克攻城战斗截图：白日门混战" style="display: block; width: 100%; height: auto;">
+        <img src="shabak-1228-4.jpg" alt="沙巴克攻城战斗截图：火墙大战" style="display: block; width: 100%; height: auto;">
+        <img src="shabak-1228-5.jpg" alt="沙巴克攻城战斗截图：铁血兄弟汇列队合影" style="display: block; width: 100%; height: auto;">
+      </div>
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 420px)); gap: 1rem; justify-content: center; margin-block: 1.2rem;">
+        <img src="shabak-1228-6.jpg" alt="沙巴克攻城胜方奖励7000元发放记录：战神殿" style="display: block; width: 100%; height: auto;">
+        <img src="shabak-1228-7.jpg" alt="沙巴克攻城败方奖励3000元发放记录：铁血兄弟汇" style="display: block; width: 100%; height: auto;">
+      </div>
+    </section>
     <section id="recharge">
       <h2>元宝充值（支持全球所有货币）</h2>
       <p class="recharge-copy">本服通过 stripe 收款，支持 Visa 借记卡（Visa Debit）、Apple Pay、微信支付等付款方式。</p>
