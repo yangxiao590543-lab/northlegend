@@ -24,9 +24,13 @@
   nav a:hover { color: #111; text-decoration: underline; }
   .hero { position: relative; overflow: hidden; isolation: isolate; border-bottom: 1px solid var(--line); background: linear-gradient(135deg, #0f172a 0%, #312e81 48%, #9a3412 100%); }
   .hero::after { content: ""; position: absolute; z-index: -1; inset: 0; opacity: .42; background: linear-gradient(25deg, transparent 60%, #fbbf2421 60.15%, transparent 60.4%), radial-gradient(ellipse at 78% 70%, #fb923c3d, transparent 50%); }
-  .hero .wrap { display: grid; grid-template-columns: 1fr; align-items: center; gap: clamp(1.5rem, 5vw, 4rem); padding-block: clamp(2.5rem, 7vw, 5rem); }
+  .hero .wrap { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 27rem); align-items: center; gap: clamp(1.5rem, 5vw, 4rem); padding-block: clamp(2.5rem, 7vw, 5rem); }
   .download-panel { max-width: 40rem; margin-inline: auto; text-align: center; }
   .poster { width: 100%; max-width: 480px; height: auto; justify-self: center; }
+  .zone2-promo { text-align: left; }
+  .zone2-promo h2 { margin-top: 0; }
+  .zone2-promo .poster { display: block; margin-inline: auto; }
+  .zone2-copy p { margin: .55rem 0; }
   h1, h2 { font-family: "Noto Serif SC", "Songti SC", SimSun, serif; line-height: 1.15; text-shadow: 0 1px 0 #ffe49a, 0 0 6px #f28a27, 0 0 12px #b84216; }
   h1 { font-size: clamp(2.65rem, 8vw, 6.5rem); margin: 0; letter-spacing: .035em; }
   .download-title { margin: 0; color: #f8fafc; font-size: clamp(2.4rem, 7vw, 5.5rem); letter-spacing: .08em; } to { transform: scale(1.025); } }
@@ -64,7 +68,7 @@
 <div class="announcement-preview"><img src="图片_20261227192733_192_4.jpg" alt="微信群、抖音群和群主微信二维码，请大家加入最新群组并收藏本站网址"></div>
 <header><div class="wrap">
   <a class="brand" href="#home">北美归来传奇</a>
-  <nav aria-label="主导航"><a href="#shabak-gallery">攻城图集</a><a href="#recharge">美元充值</a><a href="#support">客服与退款</a></nav>
+  <nav aria-label="主导航"><a href="#miami-zone2">迈阿密二区</a><a href="#shabak-gallery">攻城图集</a><a href="#recharge">美元充值</a><a href="#support">客服与退款</a></nav>
 </div></header>
 <main id="home">
   <div class="hero"><div class="wrap">
@@ -75,6 +79,15 @@
       <div class="hero-actions"><a class="button" href="https://github.com/yangxiao590543-lab/northlegend/releases/download/northlegend/V1.1.rar">海外玩家下载</a></div>
       <div class="hero-actions"><a class="button" href="https://wwboy.lanzouv.com/iyEap4j7ruxg">中国国内玩家下载</a></div>
     </div>
+    <aside class="zone2-promo" id="miami-zone2">
+      <h2>迈阿密二区 · 1月3日公测</h2>
+      <img class="poster" src="miami-zone2-poster-fixed.jpg" alt="北美归来传奇迈阿密二区海报：1月3日公测，洛杉矶时间1月4日下午5点正式开区">
+      <div class="zone2-copy">
+        <p>最近在玩北美归来传奇，1.76小极品，开了快一个月了，玩着挺稳。</p>
+        <p>他家二区要开了，服务器在迈阿密，1月3号公测，4号正式开区。欧洲玩延迟是真低，英国75-90，法国85-100，德国90-105，中东欧也就120-140，打架抢怪不卡。</p>
+        <p>现在帮宣传还有奖励，发微信群、关注他家抖音、发朋友圈，三种各能领一次，传送石+10万金币+双倍经验勋章2个+超红超蓝各50，截图发客服微信dfd2008就给奖励。</p>
+      </div>
+    </aside>
   </div></div>
   <div class="wrap">
     <section id="shabak-gallery">
